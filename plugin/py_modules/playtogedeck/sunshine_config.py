@@ -15,7 +15,7 @@ WEB_UI_PORT = 47990
 def managed_settings(
     apps_path: str, extra_origins: Iterable[str] = (), max_bitrate_mbps: int = 0, upnp: bool = False
 ) -> Dict[str, str]:
-    """Settings validated on the Steam Deck (see docs/PLAN.md, stage 0 findings)."""
+    """Settings validated on the Steam Deck."""
     settings = {
         # The Qt tray icon crashes Sunshine in Game Mode (no X display for root).
         "system_tray": "disabled",

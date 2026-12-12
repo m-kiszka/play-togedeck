@@ -83,8 +83,7 @@ Ubuntu and Debian, `webkit2gtk4.1` on Fedora, `webkit2gtk-4.1` on Arch).
 
 ## Building
 
-See [docs/development.md](docs/development.md). [docs/PLAN.md](docs/PLAN.md) has the plan and the
-measurements from the real Deck.
+See [docs/development.md](docs/development.md).
 
 ## License
 
